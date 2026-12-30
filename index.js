@@ -1,22 +1,23 @@
 window.onload = function() {
     var inputInteger;
+    struct = new ArrayStruct([]);
 
     document.getElementById("arrayAdd").onclick = function() {
-        inputInteger = document.getElementById("numberId").value;
-        addToArray(inputInteger);
-        elementsToIndex(inputInteger);
+        inputInteger = document.getElementById("numberId").valueAsNumber;
+        struct.add(inputInteger);
     }
 
     document.getElementById('arrayRemove').onclick = function() {
-        removeLast();
-        removeLastElementFromIndex();
+        struct.remove();
     }
 
     document.getElementById('removeAll').onclick = function() {
-        emptyArray();
-        removeAllFromIndex(); 
+        struct.removeAll();
     }
     
+    document.getElementById("bubbleSort").onclick = function() {
+        bubbleSort(struct);
+    }
 
 
 }
