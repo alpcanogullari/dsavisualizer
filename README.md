@@ -4,9 +4,9 @@ Using JavaScript, HTML and CSS to develop a basic Data Structures and Algorithms
 
 ## Implementation Milestones
 
-- Array visualization (implemented, requires polishing)
-- Bubble sort playback (in progress)
-- Heap sort visualization
+- Array visualization (implemented, requires polishing) ☑️
+- Bubble sort playback (implemented, might need to work with highlighting later) ☑️
+- Heap sort visualization (currently on, not yet started 
 - Insertion sort visualization
 - Linked lists
 - Stacks
