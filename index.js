@@ -12,5 +12,11 @@ window.onload = function() {
         removeLastElementFromIndex();
     }
 
+    document.getElementById('removeAll').onclick = function() {
+        emptyArray();
+        removeAllFromIndex(); 
+    }
+    
+
 
 }

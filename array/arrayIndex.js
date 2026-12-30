@@ -11,3 +11,10 @@ function removeLastElementFromIndex() {
     const parent = document.querySelector(".arrayElement")
     parent.removeChild(parent.lastChild);
 }
+
+function removeAllFromIndex() {
+    const parent = document.querySelector(".arrayElement");
+    while (parent.lastElementChild) {
+        parent.removeChild(parent.lastChild);
+    }
+}
