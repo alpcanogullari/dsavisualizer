@@ -46,7 +46,7 @@
 }
 
 
-/* Subtle shading for the bars and controls */
+/* Subtle shading for the bars and controls */ /* made by codex */
 .arrayElement > div {
     background-image: linear-gradient(to bottom, #f7faff, #dce7f4);
     box-shadow: 0 3px 6px rgba(25, 45, 75, 0.12);
