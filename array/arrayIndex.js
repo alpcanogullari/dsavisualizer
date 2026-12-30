@@ -3,7 +3,6 @@ function elementsToIndex(element) {
     var head = document.createElement("div");
     head.textContent = element;
     head.style.height = element*2 + "px";
-    head.style.maxHeight = 200 + "px";
     parent.appendChild(head);
     console.log(element);
 }
