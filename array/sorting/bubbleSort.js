@@ -8,11 +8,11 @@ async function bubbleSort(str) {
         for (let j = 0; j < len-i-1; j++) {
             structArray[j].highlight(true);
             structArray[j+1].highlight(true);
-            await delay (250)
+            await delay (20)
             if (structArray[j].value > structArray[j+1].value) {
                 str.swap(j, j+1);
                 swapped = true;
-                await delay(250);
+                await delay(20);
                 structArray[j].resetColor();
                 structArray[j+1].resetColor();
                 await delay(20);
@@ -22,7 +22,7 @@ async function bubbleSort(str) {
                 structArray[j].highlight(false);
                 structArray[j+1].highlight(false);
             }
-            await delay(250);
+            await delay(20);
         }    
         
         if (!swapped) {
@@ -31,8 +31,3 @@ async function bubbleSort(str) {
     }
 }
 
-
-
-function delay(ms) {
-    return new Promise(resolve => setTimeout(resolve, ms));
-}
